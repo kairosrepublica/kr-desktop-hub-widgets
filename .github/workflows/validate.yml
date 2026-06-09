@@ -1,0 +1,22 @@
+name: validate-widget-framework
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  windows-build-and-policy-tests:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build solution
+        run: dotnet build KRDesktopHub.Widgets.sln -c Release
+      - name: Run policy tests
+        run: dotnet run --project tests/KRDesktopHub.WidgetFramework.PolicyTests/KRDesktopHub.WidgetFramework.PolicyTests.csproj -c Release
+      - name: Run public payload validator
+        run: python tools/validate_framework.py

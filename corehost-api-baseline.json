@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "corehost_repository": "kairosrepublica/kr-desktop-hub-corehost",
+  "corehost_release": "v2.0.0",
+  "corehost_delivered_commit": "0f880565dd96a59a443beb450f16a680015605f8",
+  "widget_repository": "kairosrepublica/kr-desktop-hub-widgets",
+  "allowed_dependencies": [
+    "KRDesktopHub.WidgetFramework",
+    "KRDesktopHub.Contracts",
+    "KRDesktopHub.WidgetSdk"
+  ],
+  "forbidden_dependencies": [
+    "KRDesktopHub.Core",
+    "KRDesktopHub.App.Windows",
+    "KRDesktopHub.Platform.Windows",
+    "another production Widget"
+  ],
+  "deferred_corehost_integration": [
+    "external Widget-content surface factory loading",
+    "approved Trading Clock tray-state keys",
+    "real Windows package-install replay"
+  ]
+}

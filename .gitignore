@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+.vs/
+TestResults/
+
+# Local-only handoffs and evidence
+.ai_co-coder_handoff/
+.private/
+*.PRIVATE.*
+*_PRIVATE.*
+
+# Local editor and operating-system artifacts
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+
+# Target-runtime smoke marker
+PREVIEWSHELL_SMOKE_RESULT_PRIVATE.txt
+
+# Python caches
+__pycache__/
+*.pyc
+.bak/
+**/bin/
+**/obj/
+**/__pycache__/
