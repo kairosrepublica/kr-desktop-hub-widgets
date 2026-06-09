@@ -74,3 +74,8 @@ docs/framework/KRDesktopHub_WidgetFrame_Widget_Developer_Handbook_v1.0.md
 ```
 
 The handbook integrates the pinned CoreHost `v2.0.0` Widget-facing contracts, the shared `WidgetFrame v0.2.1` API, package rules, capability governance, PreviewShell replay and deferred CoreHost thin-adapter boundary.
+## Widget 01 — KR World Time-Space
+
+`KR World Time-Space v0.1.0` is the first isolated production Widget project built on the shared WidgetFrame. The project includes source, domain tests, PreviewShell replay, a canonical snake_case manifest, package tooling and an explicit CoreHost installation-acceptance gate.
+
+The externally meaningful production Release remains blocked until CoreHost's thin external-package surface adapter and governed state-store bridge pass Owner-machine installation acceptance.

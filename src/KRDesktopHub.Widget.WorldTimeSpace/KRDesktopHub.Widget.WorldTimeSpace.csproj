@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>KRDesktopHub.Widget.WorldTimeSpace</AssemblyName>
+    <RootNamespace>KRDesktopHub.Widget.WorldTimeSpace</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KRDesktopHub.WidgetFramework\KRDesktopHub.WidgetFramework.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Data\holiday-pack-2026-v1.json" />
+  </ItemGroup>
+</Project>

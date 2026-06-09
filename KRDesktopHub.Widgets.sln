@@ -10,6 +10,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KRDesktopHub.WidgetFramewor
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KRDesktopHub.WidgetFramework.PolicyTests", "tests\KRDesktopHub.WidgetFramework.PolicyTests\KRDesktopHub.WidgetFramework.PolicyTests.csproj", "{AAFF1699-9D58-463A-ABF3-DCC6394EC844}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KRDesktopHub.Widget.WorldTimeSpace", "src\KRDesktopHub.Widget.WorldTimeSpace\KRDesktopHub.Widget.WorldTimeSpace.csproj", "{50140C1F-08BA-45D0-8871-A7DCFB2B36A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KRDesktopHub.Widget.WorldTimeSpace.Tests", "tests\KRDesktopHub.Widget.WorldTimeSpace.Tests\KRDesktopHub.Widget.WorldTimeSpace.Tests.csproj", "{54BDA77E-B1E9-44D7-B72E-C262F86BD7ED}"
+EndProject
 Global
   GlobalSection(SolutionConfigurationPlatforms) = preSolution
     Debug|Any CPU = Debug|Any CPU
@@ -32,5 +36,13 @@ Global
     {AAFF1699-9D58-463A-ABF3-DCC6394EC844}.Debug|Any CPU.Build.0 = Debug|Any CPU
     {AAFF1699-9D58-463A-ABF3-DCC6394EC844}.Release|Any CPU.ActiveCfg = Release|Any CPU
     {AAFF1699-9D58-463A-ABF3-DCC6394EC844}.Release|Any CPU.Build.0 = Release|Any CPU
+    {50140C1F-08BA-45D0-8871-A7DCFB2B36A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {50140C1F-08BA-45D0-8871-A7DCFB2B36A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {50140C1F-08BA-45D0-8871-A7DCFB2B36A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {50140C1F-08BA-45D0-8871-A7DCFB2B36A2}.Release|Any CPU.Build.0 = Release|Any CPU
+    {54BDA77E-B1E9-44D7-B72E-C262F86BD7ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {54BDA77E-B1E9-44D7-B72E-C262F86BD7ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {54BDA77E-B1E9-44D7-B72E-C262F86BD7ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {54BDA77E-B1E9-44D7-B72E-C262F86BD7ED}.Release|Any CPU.Build.0 = Release|Any CPU
   EndGlobalSection
 EndGlobal

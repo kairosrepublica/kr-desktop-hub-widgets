@@ -1,0 +1,88 @@
+<framework:WidgetContentSurfaceBase x:Class="KRDesktopHub.Widget.WorldTimeSpace.Presentation.WorldTimeSpaceWidgetSurface"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:framework="clr-namespace:KRDesktopHub.WidgetFramework.Presentation;assembly=KRDesktopHub.WidgetFramework">
+  <Grid x:Name="SurfaceRoot" Margin="8">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="7" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+
+    <Border Padding="8,6" Background="#F5F7FA" BorderBrush="#D8DEE7" BorderThickness="1" CornerRadius="9">
+      <Grid>
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="12" />
+          <ColumnDefinition Width="*" />
+          <ColumnDefinition Width="8" />
+          <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <StackPanel>
+          <TextBlock FontSize="12" FontWeight="SemiBold" Text="Time-space shift" />
+          <TextBlock x:Name="LocalClockText" Margin="0,2,0,0" FontSize="10" Foreground="#647180" />
+        </StackPanel>
+        <Slider x:Name="TimeShiftSlider"
+                Grid.Column="2"
+                Minimum="-24"
+                Maximum="24"
+                TickFrequency="0.5"
+                IsSnapToTickEnabled="True"
+                ValueChanged="TimeShiftSlider_OnValueChanged" />
+        <StackPanel Grid.Column="4" Orientation="Horizontal">
+          <TextBlock x:Name="OffsetLabel" Margin="0,4,6,0" FontSize="10" Foreground="#647180" Text="Now" />
+          <Button Padding="7,3" Click="NowButton_OnClick" Content="Now" />
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <Grid x:Name="CityGrid" Grid.Row="2" />
+
+    <Popup x:Name="AddCityPopup"
+           Placement="Center"
+           PlacementTarget="{Binding ElementName=SurfaceRoot}"
+           StaysOpen="False"
+           AllowsTransparency="True"
+           PopupAnimation="Fade">
+      <Border Width="430"
+              MaxHeight="520"
+              Padding="10"
+              Background="White"
+              BorderBrush="#D8DEE7"
+              BorderThickness="1"
+              CornerRadius="12">
+        <Border.Effect>
+          <DropShadowEffect BlurRadius="18" Opacity="0.22" ShadowDepth="4" />
+        </Border.Effect>
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="8" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="7" />
+            <RowDefinition Height="250" />
+            <RowDefinition Height="7" />
+            <RowDefinition Height="Auto" />
+          </Grid.RowDefinitions>
+          <DockPanel>
+            <TextBlock FontSize="14" FontWeight="SemiBold" Text="Add city" />
+            <Button DockPanel.Dock="Right" Padding="7,3" Click="CloseChooserButton_OnClick" Content="Close" />
+          </DockPanel>
+          <TextBox x:Name="ChooserSearchBox"
+                   Grid.Row="2"
+                   Padding="7,5"
+                   TextChanged="ChooserSearchBox_OnTextChanged"
+                   ToolTip="Search city or time zone" />
+          <ListBox x:Name="AvailableCitiesList"
+                   Grid.Row="4"
+                   DisplayMemberPath="ChooserLabel"
+                   MouseDoubleClick="AvailableCitiesList_OnMouseDoubleClick" />
+          <DockPanel Grid.Row="6">
+            <TextBlock x:Name="ChooserLimitText" VerticalAlignment="Center" FontSize="10" Foreground="#8793A1" />
+            <Button DockPanel.Dock="Right" Padding="9,4" Click="AddSelectedCityButton_OnClick" Content="Add selected city" />
+          </DockPanel>
+        </Grid>
+      </Border>
+    </Popup>
+  </Grid>
+</framework:WidgetContentSurfaceBase>

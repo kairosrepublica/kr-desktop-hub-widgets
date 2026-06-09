@@ -26,3 +26,5 @@ __pycache__/
 **/bin/
 **/obj/
 **/__pycache__/
+.artifacts/
+PREVIEWSHELL_SMOKE_RESULT_PRIVATE.txt

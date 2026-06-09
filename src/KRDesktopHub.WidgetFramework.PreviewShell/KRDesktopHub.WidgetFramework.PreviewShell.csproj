@@ -9,5 +9,6 @@
   <ItemGroup>
     <ProjectReference Include="..\KRDesktopHub.WidgetFramework\KRDesktopHub.WidgetFramework.csproj" />
     <ProjectReference Include="..\..\samples\KRDesktopHub.WidgetFramework.SampleWidget\KRDesktopHub.WidgetFramework.SampleWidget.csproj" />
+    <ProjectReference Include="..\KRDesktopHub.Widget.WorldTimeSpace\KRDesktopHub.Widget.WorldTimeSpace.csproj" />
   </ItemGroup>
 </Project>

@@ -1,0 +1,24 @@
+{
+  "manifest_schema_version": 1,
+  "widget_id": "kr.world-time-space",
+  "display_name": "KR World Time-Space",
+  "package_version": "0.1.0",
+  "required_contracts_version": "1.0.0",
+  "minimum_host_version": "2.0.0",
+  "entry_assembly": "KRDesktopHub.Widget.WorldTimeSpace.dll",
+  "entry_type": "KRDesktopHub.Widget.WorldTimeSpace.Presentation.WorldTimeSpaceWidgetSurfaceFactory",
+  "activation_mode": "OnDemand",
+  "capabilities": [
+    "ui.surface",
+    "height.report",
+    "state.persist",
+    "context-menu.register",
+    "dialog.request"
+  ],
+  "default_enabled": true,
+  "default_collapsed": false,
+  "preferred_expanded_height_dip": 220,
+  "minimum_collapsed_height_dip": 44,
+  "settings_schema_version": 1,
+  "state_schema_version": 1
+}

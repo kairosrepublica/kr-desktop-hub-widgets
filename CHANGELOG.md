@@ -68,3 +68,12 @@
 - Remote continuous-integration result.
 
 Generated candidate: 2026-06-09T16:42:11+03:00
+## Unreleased — KR World Time-Space v0.1.0 candidate
+
+- Added the first isolated production Widget project: `kr.world-time-space`.
+- Added four-column 600-DIP city grid, responsive five- and six-column modes, Local protection, context-menu city management, time-space slider and adaptive height.
+- Added Widget-local state abstraction and PreviewShell remount-persistence fixture.
+- Added embedded offline fixed-date holiday baseline pack with explicit provenance limitation.
+- Added canonical `.krwidget.zip` build and validation tools.
+- Added Widget-specific domain tests and PreviewShell automated growth, shrinkage, collapse, expand and self-close replay.
+- Added the standalone `KRDesktopHub_WidgetFramework_AI_CoCoder_Handoff_v1.1.md` onboarding handoff.

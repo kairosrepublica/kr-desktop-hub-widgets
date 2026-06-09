@@ -1,15 +1,24 @@
-# Next Valid Action
+# Next valid action
 
-Run the private Owner-machine publisher from the AI co-coder handoff.
+## Widget 01 only
 
-It performs aggregate read-only preflight, Windows build gates, local scoped commit, public repository creation or update, immediate push and origin/main verification.
+Run the private `KR World Time-Space v0.1.0` build-first publisher from the AI co-coder handoff.
 
-After remote continuous integration passes, begin `KR World Time-Space` production implementation on top of `WidgetFrame`.
-
-## Canonical single-file entry point
-
-Before implementing the next production Widget, read:
+The publisher will:
 
 ```text
-docs/framework/KRDesktopHub_WidgetFrame_Widget_Developer_Handbook_v1.0.md
+validate the exact public candidate
+build the complete Windows solution in isolated staging
+run WidgetFrame policy tests
+run World Time-Space tests
+run PreviewShell smoke replay
+build and validate kr.world-time-space-0.1.0.krwidget.zip
+update the Widgets repository
+push one scoped commit
+verify origin/main
+print the local test-package path and SHA-256
 ```
+
+## Hard stop
+
+Do not begin KR Trading Clock until KR World Time-Space passes the CoreHost install acceptance gate.

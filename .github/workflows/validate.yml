@@ -1,4 +1,4 @@
-name: validate-widget-framework
+name: validate-widgets
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 jobs:
-  windows-build-and-policy-tests:
+  windows-build-and-tests:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -16,7 +16,13 @@ jobs:
           dotnet-version: '10.0.x'
       - name: Build solution
         run: dotnet build KRDesktopHub.Widgets.sln -c Release
-      - name: Run policy tests
-        run: dotnet run --project tests/KRDesktopHub.WidgetFramework.PolicyTests/KRDesktopHub.WidgetFramework.PolicyTests.csproj -c Release
+      - name: Run WidgetFrame policy tests
+        run: dotnet run --project tests/KRDesktopHub.WidgetFramework.PolicyTests/KRDesktopHub.WidgetFramework.PolicyTests.csproj -c Release --no-build
+      - name: Run World Time-Space tests
+        run: dotnet run --project tests/KRDesktopHub.Widget.WorldTimeSpace.Tests/KRDesktopHub.Widget.WorldTimeSpace.Tests.csproj -c Release --no-build
       - name: Run public payload validator
         run: python tools/validate_framework.py
+      - name: Build World Time-Space package
+        run: python tools/build_world_time_space_package.py --output-dir .artifacts/world-time-space
+      - name: Validate World Time-Space package
+        run: python tools/validate_world_time_space_package.py .artifacts/world-time-space/kr.world-time-space-0.1.0.krwidget.zip

@@ -3,7 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="KR Desktop Hub WidgetFramework PreviewShell"
         Width="1080"
-        Height="700"
+        Height="760"
         MinWidth="760"
         MinHeight="520"
         Background="#F4F5F7">
@@ -18,7 +18,12 @@
       <StackPanel>
         <TextBlock FontSize="16" FontWeight="SemiBold" Text="PreviewShell controls" />
         <WrapPanel Margin="0,10,0,0">
-          <TextBlock Margin="0,4,8,0" VerticalAlignment="Center" Text="Viewport width" />
+          <TextBlock Margin="0,4,8,0" VerticalAlignment="Center" Text="Widget" />
+          <ComboBox x:Name="WidgetSelector" Width="180" SelectionChanged="WidgetSelector_OnSelectionChanged">
+            <ComboBoxItem Tag="sample">Framework Sample</ComboBoxItem>
+            <ComboBoxItem Tag="world-time-space">KR World Time-Space</ComboBoxItem>
+          </ComboBox>
+          <TextBlock Margin="16,4,8,0" VerticalAlignment="Center" Text="Viewport width" />
           <ComboBox x:Name="WidthSelector" Width="120" SelectionChanged="WidthSelector_OnSelectionChanged">
             <ComboBoxItem Tag="600">600 DIP</ComboBoxItem>
             <ComboBoxItem Tag="760">760 DIP</ComboBoxItem>
@@ -34,7 +39,7 @@
                   Margin="16,0,0,0"
                   Padding="12,4"
                   Click="MountButton_OnClick"
-                  Content="Mount Sample Widget" />
+                  Content="Mount selected Widget" />
         </WrapPanel>
         <TextBlock x:Name="StatusText" Margin="0,10,0,0" FontSize="12" Foreground="#656C76" />
       </StackPanel>

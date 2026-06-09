@@ -1,14 +1,8 @@
 {
-  "schema_version": 1,
-  "artifact": "KR Desktop Hub Widgets WidgetFrame developer handbook public candidate v1.0 no-local-scan correction v1.0.6",
-  "generated_at": "2026-06-09T17:07:54+00:00",
-  "pinned_framework": "KRDesktopHub.WidgetFramework Interactive WidgetFrame v0.2.1",
-  "canonical_single_file_entrypoint": "docs/framework/KRDesktopHub_WidgetFrame_Widget_Developer_Handbook_v1.0.md",
-  "build_first_gate": "isolated Windows staging before formal workspace mutation",
-  "unattended_smoke_replay": "private result marker plus process exit code",
-  "nullable_flow_gate": "freeze non-null locals with ?? throw; reject direct nullable field dereference",
-  "xaml_initialization_gate": "select width baseline after InitializeComponent; reject XAML-time IsSelected=True",
-  "public_validation_domain": "manifest-declared files only in mixed workspace; strict root closure only for extracted candidate artifact",
+  "artifact": "KR Desktop Hub Widgets public candidate",
+  "release_scope": "KR World Time-Space v0.1.0 candidate plus WidgetFramework AI Co-Coder Handoff v1.1",
+  "base_remote_commit": "2dcdee7c0702fa02b9eb37c5b46aa8544c392fc7",
+  "public_validation_domain": "explicit manifest only; no local workspace recursive scan",
   "files": [
     {
       "path": ".editorconfig",
@@ -16,15 +10,15 @@
     },
     {
       "path": ".github/workflows/validate.yml",
-      "sha256": "777dbff48bb2aa5278bb8dce3b11337255fb0c4331cbc59654e7902d6990319d"
+      "sha256": "95cd0de2d45fda917212f6130b7ef72eb91f61b56b0ccc8a227c9c93d55d6a9a"
     },
     {
       "path": ".gitignore",
-      "sha256": "a4e2a5eb866c309d43746bdfe313643ebabc38c5f1ce39be9c74ee8d66aee564"
+      "sha256": "d65cf500431fe2a6960869de1436ecac36cfbfe901d025c57efeb080a8dc64b2"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "0a6cf47d1397821db9a3ed2af91e45a3ac49cd0a2988c45d29081c2a5c3123a7"
+      "sha256": "9942657f84c6ef04bc279ef67742d30666b14c1b751d5dabf28c556effd2495b"
     },
     {
       "path": "Directory.Build.props",
@@ -32,7 +26,7 @@
     },
     {
       "path": "KRDesktopHub.Widgets.sln",
-      "sha256": "1bc5b155ba3aad7061ac97c03d6dd7b537eb498e47678d72632ecb2622d082a8"
+      "sha256": "2e73d476edd6958f454428604d9d63e6d76f96336d7b6ffd041df638c9e31301"
     },
     {
       "path": "LICENSE_DECISION_PENDING.md",
@@ -40,11 +34,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "1224e68b3adca49235913ee3b0b20b7dd91f97033ecb61e60f9d2ccd77ad80de"
+      "sha256": "a23e2d9f1ce20147e70cda33a67924ede38b090c4a7937ce157ce46933fa3d79"
     },
     {
       "path": "ROADMAP.md",
-      "sha256": "a907943191c33eb0bc5a9f86594fce7af25a8e853ef1f222ee7f3f7c4c53c5ce"
+      "sha256": "7b1e1b5ae0c2b2706cf995c76566339593eb35c4df2f81dfb6a7d1632c2a31c4"
     },
     {
       "path": "corehost-api-baseline.json",
@@ -71,12 +65,16 @@
       "sha256": "76401db34af7b2c6f08f206c191d8e99cd82a85293fa352ecf1ccbb088e8f025"
     },
     {
+      "path": "docs/framework/KRDesktopHub_WidgetFramework_AI_CoCoder_Handoff_v1.1.md",
+      "sha256": "e9a2db9d36fe466f565dc405ab3c758531403df9eb96c26d10a92a8a23c83266"
+    },
+    {
       "path": "docs/framework/KR_Desktop_Hub_Widget_Responsive_Width_And_Compact_Height_Development_Guide_v1.0.md",
       "sha256": "3691e57442451f3e0b72d253865ccdae965836bba922d31a1847fef642f36d8b"
     },
     {
       "path": "docs/handoff/NEXT_VALID_ACTION.md",
-      "sha256": "de27c57f0db746a905af20bc3aca39627f2a2e13b11e65d0b4f0b8d739aeed69"
+      "sha256": "d74b3a5103579470d32035205adedb996dd2105f8ed0b98d932615c391325b31"
     },
     {
       "path": "docs/integration/KR_Desktop_Hub_CoreHost_Thin_Integration_Adapter_DEFERRED_v1.0.md",
@@ -103,8 +101,20 @@
       "sha256": "873f17c5ab00b28b5c4b11426e7cf43b83b539653097afa3a644a20574a213f4"
     },
     {
+      "path": "docs/upstream/KR_Desktop_Hub_CoreHost_Widget_Capability_Errata_v2.0.0.md",
+      "sha256": "cf71cac20a842f7a7fd66fdc40197a2f206a02d586954104cd0eddf490ab2e61"
+    },
+    {
       "path": "docs/upstream/KR_Desktop_Hub_CoreHost_Widget_Developer_API_v2.0.0.md",
       "sha256": "33fa9f74b90750f84a66e0f367cf68b13d7a343cafa49b1d29866dd408ba5a5f"
+    },
+    {
+      "path": "docs/widgets/KR_World_Time_Space_Install_Acceptance_Gate_v0.1.0.md",
+      "sha256": "5e1758ab3b8f70ac4a6fe2566cdac7f700df04cc0e0f3a3fbda1571d4cd3c9c6"
+    },
+    {
+      "path": "docs/widgets/KR_World_Time_Space_Widget_v0.1.0.md",
+      "sha256": "fd7265b6782d9308357de2854c5bbae002dd034f4e9c0a9ce9bd3f205734135f"
     },
     {
       "path": "global.json",
@@ -173,6 +183,78 @@
     {
       "path": "samples/KRDesktopHub.WidgetFramework.SampleWidget/SampleWidgetSurfaceFactory.cs",
       "sha256": "6c1eb3925f8bca5b867183e48d0007d3dbc751f0aaf8430922bc485e74b31b73"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Data/holiday-pack-2026-v1.json",
+      "sha256": "bbd569a1759bb7b862f35cdc564ae3c4cb206135b9fef5b472c49effe23a7921"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/IWorldTimeSpaceClock.cs",
+      "sha256": "99657baa36a937add3c574f27f20371ea15b08dca1c0a1fe8da70bf41c10d0eb"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/IWorldTimeSpaceStateStore.cs",
+      "sha256": "5b920f811e0ff23f1ac7f6c3d5901fa5ecbffc08392a974d4a2653dabf09b8ed"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/InMemoryWorldTimeSpaceStateStore.cs",
+      "sha256": "bf2f2973002999cfe1b1afbf9c79298ed9bb676f83cd057b8e6c230293a3d426"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/WorldTimeSpaceCity.cs",
+      "sha256": "a12436e9ec5226ba26078fb2acdeabeaaf6e85a43a5f56e3eac0ea43bb1da584"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/WorldTimeSpaceCityRegistry.cs",
+      "sha256": "d7ec0f0ac9e16685318de688660d3514791710dcf723e9aa3e26605fe62507e8"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/WorldTimeSpaceHolidayPack.cs",
+      "sha256": "a9a1d543381d8d2d0fc95cdbaa05dc1718507858e6dfc094e5f6d343e79ffa1f"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/WorldTimeSpaceLayoutPolicy.cs",
+      "sha256": "240c850439bdb355bd3987ac2be4b88c2dd755593346e2dea15deed79e9a985d"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/WorldTimeSpaceModel.cs",
+      "sha256": "278c95990f81819390363db487026f1ff6ed8ffba3ad4e5f5a1eb4751ee65f37"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/WorldTimeSpaceState.cs",
+      "sha256": "3dd1f20d0c41b5e5ba5136c25740d28f76b6eae81aa061e79673afadfe5556df"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Domain/WorldTimeSpaceTimeZoneResolver.cs",
+      "sha256": "1e9fc0d3124e915503b36409148a3617c3c11a5cfb18cf10defa232ccbf3d4a3"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/KRDesktopHub.Widget.WorldTimeSpace.csproj",
+      "sha256": "120d848707785e42c1fcfdbdd3795ac560d385ad11c6ae8fa22e34689892aa3c"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Presentation/WorldTimeSpaceCityCard.cs",
+      "sha256": "4113f3a3d0e0e2a04fc4248a32454d20632d138fc7ef652e6cc47adb60c49427"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Presentation/WorldTimeSpaceWidgetSurface.xaml",
+      "sha256": "20799f64f3fa0b32462d337b6d826a571ec1756c8771430d0ee3f2dc4131d23b"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Presentation/WorldTimeSpaceWidgetSurface.xaml.cs",
+      "sha256": "3b79dbd66b510b81433c5e9e519398d1ef62124aeaea71de6efa28507cd2808c"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Presentation/WorldTimeSpaceWidgetSurfaceFactory.cs",
+      "sha256": "3365c14b525f750d461abcea88102c3743f0aa1e758d73abdc44682851795112"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/Properties/AssemblyInfo.cs",
+      "sha256": "d1f1bf367ffde801fd5450d6d90dd9f8af78568bb54c2f5f0b6ffbbd29d49a17"
+    },
+    {
+      "path": "src/KRDesktopHub.Widget.WorldTimeSpace/manifest.json",
+      "sha256": "86acd3e30451658b2f7568e3671e231066882501f1ac6c17928a00d62962693d"
     },
     {
       "path": "src/KRDesktopHub.WidgetFramework/Contracts/IWidgetContentSurfaceFactory.cs",
@@ -252,15 +334,23 @@
     },
     {
       "path": "src/KRDesktopHub.WidgetFramework.PreviewShell/KRDesktopHub.WidgetFramework.PreviewShell.csproj",
-      "sha256": "b7f788793561095ad537ef0cc07cf72b8a41bc4b398515f38699b718ce4ec586"
+      "sha256": "18d1827de5182ee9047b41b92ac72e8197e3a9bfceea754621c357e3730fb3a5"
     },
     {
       "path": "src/KRDesktopHub.WidgetFramework.PreviewShell/MainWindow.xaml",
-      "sha256": "4bb21f5648d2dab209e652da9c438e866676fba4dd23033fecc207600e9560e4"
+      "sha256": "4c05b6257d4b83d25dbc1a8fd61dc6d06c4869ddb0edd9bcab337898cd1576c7"
     },
     {
       "path": "src/KRDesktopHub.WidgetFramework.PreviewShell/MainWindow.xaml.cs",
-      "sha256": "6b14c57a1ac5b384a7ffd9a4052a1b6a191a64e5c5895eef2d26df4b5b3763f3"
+      "sha256": "53bd566f9c6e8f9db755c79815113778066d71cf157260b4c8f8ad0bf4812119"
+    },
+    {
+      "path": "tests/KRDesktopHub.Widget.WorldTimeSpace.Tests/KRDesktopHub.Widget.WorldTimeSpace.Tests.csproj",
+      "sha256": "e221d84914dce80e030ad55dfeebc4f2b352b6c31d5268bd5ff7d62077448c2a"
+    },
+    {
+      "path": "tests/KRDesktopHub.Widget.WorldTimeSpace.Tests/Program.cs",
+      "sha256": "7c02900ddb22154836bdaa08c2e179de1628047568f21814d584a8801ca466a3"
     },
     {
       "path": "tests/KRDesktopHub.WidgetFramework.PolicyTests/KRDesktopHub.WidgetFramework.PolicyTests.csproj",
@@ -271,13 +361,24 @@
       "sha256": "0cebf1a791cbd6a22c453ea3f22ee9353c033ed2302fdd1b8540c2cd2fbbbece"
     },
     {
+      "path": "tools/build_world_time_space_package.py",
+      "sha256": "4f1a41d1b6ea14c3088b7c6058edc5b5c55497e7d71c8f5ceb93ce4b3af90c3a"
+    },
+    {
       "path": "tools/validate_foundation.py",
       "sha256": "6dafebe6766a7eaaa26d1bcbafe80b4b4d8dca0ddaf789f396323568f627a054"
     },
     {
       "path": "tools/validate_framework.py",
-      "sha256": "7031c185d0b0dc7211566fbb3fb27cf35d15eadc6ab480123e230b9591771ccd"
+      "sha256": "0931050fe3c71a6509ae36444661e57619784876e9fe0461071d7e223d9745f1"
+    },
+    {
+      "path": "tools/validate_world_time_space_package.py",
+      "sha256": "ec61b3d0f8008d5b64b621a1190615ef5ee3b0b40091f919dba768ae512e4bd6"
+    },
+    {
+      "path": "tools/validate_world_time_space_source.py",
+      "sha256": "4ce18ec999b49e99644a7c5a7c166ba70f7947e11e5798c7b555d1f90b5bdf38"
     }
-  ],
-  "local_untracked_scan": "disabled"
+  ]
 }

@@ -6,6 +6,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -263,6 +264,14 @@ def validate_git_fixture(entries: dict[str, str]) -> None:
             fail("negative trailing-whitespace fixture was not rejected")
 
 
+
+def validate_world_time_space_source() -> None:
+    result = run([sys.executable, "tools/validate_world_time_space_source.py"], ROOT)
+    if result.returncode != 0:
+        fail(result.stdout + result.stderr)
+    print(result.stdout.strip())
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -279,6 +288,7 @@ def main() -> int:
     validate_markers(entries)
     validate_wpf_partial_roots()
     validate_preview_shell_nullable_flow_and_initialization()
+    validate_world_time_space_source()
     validate_git_fixture(entries)
     print("STATIC_SCAN PASS: explicit-manifest public scan, JSON/XML/YAML parsing and architecture markers")
     print("REAL_LOCAL_FIXTURE PASS: exact manifest-scoped Git payload accepted")
