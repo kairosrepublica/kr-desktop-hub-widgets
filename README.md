@@ -1,81 +1,62 @@
 # KR Desktop Hub Widgets
 
-Independent production-Widget repository candidate for KR Desktop Hub.
+A public widget collection for **KR Desktop Hub**.
 
-## Current framework checkpoint
+This repository stores standalone widget modules, source snapshots, build scripts, screenshots, and public-facing documentation for the KR Desktop Hub widget ecosystem.
 
-```text
-KRDesktopHub.WidgetFramework v0.2.1
+## Featured widget: World Time-Space 0.4.7
+
+**World Time-Space** is a compact global-time widget with two display modes:
+
+- **Map mode** — a curated world map with city labels and a live day/night overlay.
+- **City-list mode** — compact city cards for fast time scanning.
+
+Switch modes by double-clicking the **World Time-Space** title.
+
+![World Time-Space Widget 0.4.7](docs/images/world-timespace-widget-0.4.7-map.png)
+
+## Current published module
+
+| Widget | Version | Path | Notes |
+|---|---:|---|---|
+| World Time-Space | 0.4.7 | `widgets/world-timespace/` | Map/list mode, 286-DIP compact height, centered map crop, single bottom border |
+
+## Build World Time-Space
+
+```powershell
+cd .\widgets\world-timespace
+python .\BUILD_TIMESPACE_WIDGET_0_4_7.py
 ```
 
-The shared framework now includes a reusable `WidgetFrame` for Widget-level card behavior:
+Expected output:
 
 ```text
-collapsible content
-self-close request broker
-adaptive full-frame height reporting
-responsive-width forwarding
-fixed CoreHost outer-popup boundary
-PreviewShell interaction replay
+KR_World_TimeSpace_Widget_0.4.7.krwidget.zip
+TIMESPACE_WIDGET_0_4_7_BUILD_REPORT.json
 ```
 
-## Boundary
-
-CoreHost owns the outer popup, host-level scrolling, installed-package management, persistent Widget inventory and tray-icon arbitration.
-
-`KRDesktopHub.WidgetFramework` owns reusable Widget-level frame behavior and content mounting. A close button submits `RequestCloseSelf()` through a mount-scoped sink. The mounted Widget can close only itself. It cannot target another Widget, uninstall a package directly or close the CoreHost process.
-
-## Shared-framework rule
-
-Production Widgets may share only versioned, immutable framework infrastructure:
+## Default cities
 
 ```text
-KRDesktopHub.WidgetFramework
-released KRDesktopHub.Contracts
-released KRDesktopHub.WidgetSdk
+Local
+Los Angeles
+New York
+Buenos Aires
+Lisbon
+Johannesburg
+Istanbul
+Dubai
+Ho Chi Minh City
+Hong Kong
+Tokyo
+Sydney
 ```
 
-Production Widgets must not import one another or share mutable runtime state, settings, domain models, packages or release checkpoints.
-
-## Pinned upstream
+## Repository layout
 
 ```text
-CoreHost release:
-v2.0.0
-
-CoreHost delivered commit:
-0f880565dd96a59a443beb450f16a680015605f8
+docs/images/world-timespace-widget-0.4.7-map.png
+widgets/world-timespace/
 ```
 
-## Windows validation
-
-```text
-dotnet build KRDesktopHub.Widgets.sln -c Release
-dotnet run --project tests/KRDesktopHub.WidgetFramework.PolicyTests/KRDesktopHub.WidgetFramework.PolicyTests.csproj -c Release
-python tools/validate_framework.py
-```
-
-## PreviewShell
-
-```text
-dotnet run --project src/KRDesktopHub.WidgetFramework.PreviewShell/KRDesktopHub.WidgetFramework.PreviewShell.csproj -c Release
-```
-
-Use the frame header buttons to test collapse, expand and self-close request behavior. Use `Mount Sample Widget` to remount after a self-close request.
-
-Generated candidate: 2026-06-09T16:42:11+03:00
-
-## Single-file Widget developer entry point
-
-Future AI co-coders should begin with:
-
-```text
-docs/framework/KRDesktopHub_WidgetFrame_Widget_Developer_Handbook_v1.0.md
-```
-
-The handbook integrates the pinned CoreHost `v2.0.0` Widget-facing contracts, the shared `WidgetFrame v0.2.1` API, package rules, capability governance, PreviewShell replay and deferred CoreHost thin-adapter boundary.
-## Widget 01 — KR World Time-Space
-
-`KR World Time-Space v0.1.0` is the first isolated production Widget project built on the shared WidgetFrame. The project includes source, domain tests, PreviewShell replay, a canonical snake_case manifest, package tooling and an explicit CoreHost installation-acceptance gate.
-
-The externally meaningful production Release remains blocked until CoreHost's thin external-package surface adapter and governed state-store bridge pass Owner-machine installation acceptance.
+This repository is a public timestamped engineering record for KR Desktop Hub widget development.
